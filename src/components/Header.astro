@@ -1,6 +1,10 @@
 ---
+import { getCollection } from 'astro:content';
+const hasClients = (await getCollection('testimonials')).length > 0;
 const links = [
   { href: '#work', label: 'Work' },
+  { href: '#services', label: 'Services' },
+  ...(hasClients ? [{ href: '#clients', label: 'Clients' }] : []),
   { href: '#team', label: 'Team' },
   { href: '#contact', label: 'Contact' },
 ];

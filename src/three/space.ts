@@ -57,7 +57,8 @@ const METEOR_GAP_MAX = 8;
 
 const BAND_NORMAL = new Vector3(0.25, 0.9, 0.35).normalize();
 const BAND_ROTATION = new Quaternion().setFromUnitVectors(new Vector3(0, 1, 0), BAND_NORMAL);
-const WORD_COLOUR = rgb(0x8db8ff);
+// Matches --color-accent in global.css.
+const WORD_COLOUR = rgb(0x2f5fc0);
 // The wordmark stars start as a spiral galaxy beyond the end of the flight, tilted towards the camera.
 const GALAXY_RADIUS = 6;
 const GALAXY_ARMS = 3;

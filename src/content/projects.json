@@ -6,7 +6,10 @@
     "summary": "A bilingual digital home for bespoke interiors, furniture and decoration by Violets.",
     "url": "https://violetsdesign.com",
     "image": "/violets-preview.jpg",
-    "order": 1
+    "order": 1,
+    "did": "Design, development, bilingual SEO",
+    "stack": "Vite, React",
+    "result": "[Result to confirm]"
   },
   {
     "id": "spearfishing-madeira",
@@ -15,7 +18,10 @@
     "summary": "A destination for guided spearfishing, sport fishing and boat trips around Madeira.",
     "url": "https://spearfishingmadeira.com",
     "image": "/spearfishing-preview.jpg",
-    "order": 2
+    "order": 2,
+    "did": "Design, development, booking enquiries",
+    "stack": "[Stack to confirm]",
+    "result": "[Result to confirm]"
   },
   {
     "id": "arango",
@@ -24,6 +30,21 @@
     "summary": "A bilingual company site presenting Arango’s reinforcing-steel services and construction work.",
     "url": "https://arango.vercel.app",
     "image": "/arango-preview.jpg",
-    "order": 3
+    "order": 3,
+    "did": "Design, development, bilingual SEO",
+    "stack": "Vite, React",
+    "result": "[Result to confirm]"
+  },
+  {
+    "id": "x-watt",
+    "title": "X-WATT",
+    "category": "Renewable energy | Madeira",
+    "summary": "A bilingual company site for solar, batteries, EV charging and maintenance, with a live energy-flow animation.",
+    "url": "https://x-watt.pt",
+    "image": "/x-watt-preview.jpg",
+    "order": 4,
+    "did": "Design, development, quote request form with PDF download",
+    "stack": "Vite, React, GSAP",
+    "result": "[Result to confirm]"
   }
 ]

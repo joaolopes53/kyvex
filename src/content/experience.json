@@ -1,5 +1,6 @@
 [
-  { "id": "now", "period": "2024 - now", "company": "Independent", "role": "Software Developer", "order": 1 },
-  { "id": "b", "period": "2021 - 2024", "company": "Placeholder Company", "role": "Full-stack Developer", "order": 2 },
-  { "id": "c", "period": "2019 - 2021", "company": "Placeholder Studio", "role": "Frontend Developer", "order": 3 }
+  { "id": "websites", "period": "01", "company": "Websites", "role": "Bilingual, fast and easy to update. Built to be found on Google and read on a phone.", "order": 1 },
+  { "id": "platforms", "period": "02", "company": "Web platforms", "role": "Bookings, client areas and dashboards, shaped around how your business works.", "order": 2 },
+  { "id": "tools", "period": "03", "company": "Internal tools", "role": "Reports, forms and automations that take repeated work off your team.", "order": 3 },
+  { "id": "process", "period": "04", "company": "How we work", "role": "A call, a written proposal with fixed scope and price, regular previews, then handover and support.", "order": 4 }
 ]

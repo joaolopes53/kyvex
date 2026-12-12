@@ -10,7 +10,7 @@ tokens:
     line: "#232839"
     text: "#e8ecf6"
     muted: "#8b92a6"
-    accent: "#8db8ff"
+    accent: "#2f5fc0"
     on-accent: "#030304"
   font:
     display: "'Plus Jakarta Sans', system-ui, sans-serif"
@@ -55,11 +55,11 @@ A customer-facing studio portfolio. One scroll-driven flight through a realistic
 |---|---|
 | Header | Fixed, mono uppercase labels, underline grows on hover |
 | Loading screen | Full-screen dark field with the official Kyvex logo lockup and standalone K favicon, short progress sweep and soft exit; hidden when reduced motion is requested |
-| Hero | Sticky, viewport-centred block; label, masked headline lines and lead enter in one restrained stagger |
-| Work | Pinned horizontal strip at 900 x 600 px and above with normal motion preferences, stacked grid otherwise; linked project cards with local screenshots of each website |
+| Hero | Sticky, viewport-centred block; label, masked headline lines and a lead that says what is built and for whom enter in one restrained stagger |
+| Work | Pinned horizontal strip at 900 x 600 px and above with normal motion preferences, stacked grid otherwise; linked project cards with local screenshots of each website; each card lists what was done, the stack and the result, and omits a row whose field is empty |
 | Team | Binary-star orbit between two member columns |
-| Experience | Rows that fill with the accent on hover |
-| Testimonials | Alternating left and right quotes |
+| Services | Numbered rows (service and description) that fill with the accent on hover |
+| Clients | Alternating left and right quotes; the section and its menu link are absent when there are no quotes |
 | Contact | Footer leaving the upper half of the viewport to the wordmark |
 | Cursor | Dot that follows the mouse; a ring replaces it over links |
 

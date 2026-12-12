@@ -4,9 +4,9 @@ import { getCollection } from 'astro:content';
 const roles = (await getCollection('experience')).sort((a, b) => a.data.order - b.data.order);
 ---
 
-<section class="experience container" id="experience" aria-labelledby="experience-title">
-  <p class="label">Experience</p>
-  <h2 class="experience__title section-title" id="experience-title" data-reveal-lines>Where we have been.</h2>
+<section class="experience container" id="services" aria-labelledby="experience-title">
+  <p class="label">Services</p>
+  <h2 class="experience__title section-title" id="experience-title" data-reveal-lines>What we do.</h2>
   <ol class="experience__list">
     {
       roles.map((role) => (

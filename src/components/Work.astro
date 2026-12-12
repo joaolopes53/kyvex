@@ -2,6 +2,12 @@
 import { getCollection } from 'astro:content';
 
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+
+const facts = [
+  { label: 'What we did', key: 'did' },
+  { label: 'Built with', key: 'stack' },
+  { label: 'Result', key: 'result' },
+] as const;
 ---
 
 <section class="work" id="work" data-work aria-labelledby="work-title">
@@ -23,6 +29,18 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
               </p>
               <h3 class="item-title">{project.data.title}</h3>
               <p class="card__summary">{project.data.summary}</p>
+              <dl class="card__facts">
+                {
+                  facts.map(({ label, key }) =>
+                    project.data[key] ? (
+                      <>
+                        <dt class="label">{label}</dt>
+                        <dd>{project.data[key]}</dd>
+                      </>
+                    ) : null,
+                  )
+                }
+              </dl>
               <a class="card__link label" href={project.data.url} target="_blank" rel="noopener noreferrer">
                 Visit website
               </a>
@@ -77,6 +95,17 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
   .card__body {
     display: grid;
     gap: 0.75rem;
+  }
+
+  .card__facts {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.4rem 1.25rem;
+    font-size: 0.95rem;
+  }
+
+  .card__facts dd {
+    margin: 0;
   }
 
   .card__summary {

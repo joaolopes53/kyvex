@@ -3,7 +3,7 @@
     "id": "joao",
     "name": "João Rodrigues",
     "role": "Software Developer",
-    "bio": "Placeholder bio. What João builds, what he cares about, and the kind of problems he likes to solve.",
+    "bio": "[Real bio, two lines: what João builds and cares about.]",
     "star": "blue",
     "order": 1
   },
@@ -11,7 +11,7 @@
     "id": "diogo",
     "name": "Diogo Gonçalves",
     "role": "Software Developer",
-    "bio": "Placeholder bio. What Diogo builds, what he cares about, and the kind of problems he likes to solve.",
+    "bio": "[Real bio, two lines: what Diogo builds and cares about.]",
     "star": "violet",
     "order": 2
   }

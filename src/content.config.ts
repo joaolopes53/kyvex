@@ -11,6 +11,9 @@ const projects = defineCollection({
     url: z.string().url(),
     image: z.string().startsWith('/'),
     order: z.number().int(),
+    did: z.string().optional(),
+    stack: z.string().optional(),
+    result: z.string().optional(),
   }),
 });
 

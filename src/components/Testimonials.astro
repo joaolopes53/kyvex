@@ -4,23 +4,27 @@ import { getCollection } from 'astro:content';
 const testimonials = await getCollection('testimonials');
 ---
 
-<section class="testimonials container" aria-labelledby="testimonials-title">
-  <h2 class="label" id="testimonials-title">What clients say</h2>
-  <div class="testimonials__list">
-    {
-      testimonials.map((item) => (
-        <figure class="quote" data-reveal-fade>
-          <blockquote class="quote__text display-lead">
-            <p>&ldquo;{item.data.quote}&rdquo;</p>
-          </blockquote>
-          <figcaption class="label">
-            {item.data.author} | {item.data.role}
-          </figcaption>
-        </figure>
-      ))
-    }
-  </div>
-</section>
+{
+  testimonials.length > 0 && (
+  <section class="testimonials container" id="clients" aria-labelledby="testimonials-title">
+    <h2 class="label" id="testimonials-title">What clients say</h2>
+    <div class="testimonials__list">
+      {
+        testimonials.map((item) => (
+          <figure class="quote" data-reveal-fade>
+            <blockquote class="quote__text display-lead">
+              <p>&ldquo;{item.data.quote}&rdquo;</p>
+            </blockquote>
+            <figcaption class="label">
+              {item.data.author} | {item.data.role}
+            </figcaption>
+          </figure>
+        ))
+      }
+    </div>
+  </section>
+  )
+}
 
 <style>
   .testimonials {
